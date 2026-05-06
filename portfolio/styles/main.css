@@ -1,0 +1,12 @@
+/* filepath: c:\Users\MateusZ\Documents\portfolio\styles\main.css */
+:root { --bg:#280038; --card:#57008a; --accent:#0366d6; --text:#cccccc; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui,Segoe UI,Roboto,Arial; background:var(--bg); color:var(--text); }
+header { background:var(--card); padding:12px 16px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 1px 0 rgba(0,0,0,0.06); }
+header h1 { margin:0; font-size:1rem; }
+nav a { color:var(--accent); text-decoration:none; margin-left:10px; }
+main { max-width:880px; margin:28px auto; padding:0 16px; }
+#hero h2 { margin:0 0 6px 0; }
+#projects { margin-top:16px; display:grid; gap:12px; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); }
+.card { background:var(--card); padding:12px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+a { color:var(--accent); }
